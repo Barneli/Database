@@ -34,7 +34,7 @@ Relational database system for a Building Materials Store. Includes complex SQL 
 
 ## Приклади коду (SQL)
 
-# Створення таблиці товарів
+### Створення таблиці товарів
 CREATE TABLE tovar (
     id_tovar INT AUTO_INCREMENT PRIMARY KEY,
     name_tovar VARCHAR(255) NOT NULL,
@@ -43,7 +43,7 @@ CREATE TABLE tovar (
     FOREIGN KEY (category_id) REFERENCES part(id)
 );
 
-Вибірка даних (Аналіз продажів)
+### Вибірка даних (Аналіз продажів)
 Запит, що об'єднує дані про клієнта та замовлені ним товари:
 SELECT z.id_zamovlennia, c.prizv_client, t.name_tovar, t.price
 FROM zamovlennia z
