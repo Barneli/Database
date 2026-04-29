@@ -10,8 +10,8 @@ Relational database system for a Building Materials Store. Includes complex SQL 
 ## Інструменти та технології
 * **СУБД:** MySQL
 * **Мова запитів:** SQL (DDL, DML)
-* **Інструменти:** MySQL Workbench, phpMyAdmin
-* **Методології:** Нормалізація БД (1NF, 2NF, 3NF), проектування ER-діаграм.
+* **Інструменти:** MySQL Workbench
+* **Методології:** Нормалізація БД (1NF, 2NF, 3NF), проектування EER моделей.
 
 ## Структура проекту
 Проєкт розділений на дві основні логічні бази:
